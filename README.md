@@ -1,10 +1,14 @@
 # The Amulet
 
+![The Amulet](game/gfx/backgrounds/castle_exterior_burned_mural.png)
+
 **A choose-your-own-adventure body horror visual novel, built in Ren'Py.** *Version 1.0*
 
 You've been on the run for years. Tonight the wolves are close, the forest is closing in, and a castle that appears on no map is the only thing left standing between you and the dark. Inside is a man who paints with his own melted hand, an eye-shaped amulet that seems to know you, and a village whose "safe haven" may not be safe at all.
 
 *The Amulet* is a short, replayable horror story told in pixel art, with a dread-heavy soundscape of howling wolves, dripping water, rattling chains and something wet moving where it shouldn't. Every choice can kill you. Some of what you need to survive can only be learned by dying first.
+
+![The Marshal's bedroom](game/gfx/backgrounds/marshals_bedroom.png)
 
 > **Content notice:** body horror, gore, bodily mutilation, characters wearing human skin, violence, suffocation and character death. Not intended for young players.
 
@@ -17,6 +21,8 @@ You've been on the run for years. Tonight the wolves are close, the forest is cl
 - **Knowledge is the real inventory.** Nothing carries over between runs except what you remember.
 - **Hand-built atmosphere:** 19 pixel-art backgrounds, 4 characters with 8 facing directions each, 8 illustrated ending screens, plus fog, rain, drifting dust, flickering firelight, a vignette, screen shake and slow camera pushes.
 - **36 sound effects and music tracks** layered on separate ambience channels.
+
+![The village street](game/gfx/backgrounds/village_street.png)
 
 <details>
 <summary>The 8 endings (spoilers: names only)</summary>

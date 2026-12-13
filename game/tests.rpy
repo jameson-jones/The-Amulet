@@ -94,3 +94,19 @@ testsuite amulet:
         advance until screen "ending_title" timeout 110.0
         pause 4.0
         screenshot "test_anticlimactic_end.png"
+    testcase typo_spell:
+        run Start()
+        advance until screen "timed_choice"
+        click "Try to fit through the gap"
+        advance until screen "choice"
+        click "Go to investigate"
+        advance until screen "choice"
+        click "Go upstairs to the room he came from"
+        advance until screen "input"
+        type "marshall, CORPUS tum est puparum meum"
+        keysym "K_RETURN"
+        advance until screen "key_choice"
+        click id "key_a"
+        advance until screen "ending_title" timeout 110.0
+        pause 4.0
+        screenshot "test_typo_spell_end.png"

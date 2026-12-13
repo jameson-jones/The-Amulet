@@ -51,7 +51,7 @@ label start:
     play amb2 s_looping_heartbeat volume 0.9
     play sound s_wolf_howl_2
     with hpunch
-    "You can hear the rumble of the wolves footsteps now, catching up."
+    "You can hear the rumble of the wolves’ footsteps now, catching up."
     $ renpy.config.skipping = None
     $ choice = renpy.call_screen("timed_choice", "Do you try to fit through the gap, or continue running around the castle?", [("Try to fit through the gap", "gap"), ("Continue running around the castle", "run")], 20.0)
     if choice == "gap":
@@ -145,7 +145,7 @@ label p4:
     stop amb2
     scene bg castle_exterior_vine_wall at slow_push with Dissolve(1.2)
     play sound s_gurgling_churning_sound volume 0.6
-    "As you are brought to your nears, you face the ruined, mossy castle wall, the vines drooping and twisted in an ominous, face-like pattern."
+    "As you are brought to your knees, you face the ruined, mossy castle wall, the vines drooping and twisted in an ominous, face-like pattern."
     play sound s_whooshy_catch_on_fire_sound
     show glow_fire with Dissolve(0.4)
     play amb2 s_intense_fire_burning_loop fadein 1.0 volume 0.8
@@ -218,7 +218,7 @@ label p6:
     play amb s_fireplace_loop fadein 1.0 volume 0.6
     play amb2 s_looping_heartbeat fadein 2.0 volume 0.5
     show dust
-    "You quickly extinguish your candle and behind an old table, your body concealed underneath the dust cloth."
+    "You quickly extinguish your candle and hide behind an old table, your body concealed underneath the dust cloth."
     play sound s_soft_thud volume 0.6
     "From the gap between the cloth and the floor, you can make out heavy, black work boots entering the doorway. As he passes by, you dare to lift the cloth higher."
     show marshal west at walk_across(1.15, -0.15, 6.0) with Dissolve(0.3)
@@ -304,22 +304,22 @@ label p8:
     play music m_catacombs volume 0.5
     "Soon enough, you see a warm light on the horizon. You have finally made it to the village."
     play sound s_wolf_howl_1 volume 0.3
-    "As you reach the outskirts of town, you look back and see your stalkers fade into the darkness,"
+    "As you reach the outskirts of town, you look back and see your stalkers fade into the darkness."
     show merchant south at spot(0.72, 0.88, 1.15), breathe with dissolve
-    "A merchant welcomes you into town. “Ova ‘ere, stranger!” The merchant says with a toothless grin. “Not wearin’ much, are ya? We’ll have to fix that before the celebration. You’ve come at a great time!”"
+    "A merchant welcomes you into town. “Ova ’ere, stranger!” The merchant says with a toothless grin. “Not wearin’ much, are ya? We’ll have to fix that before the celebration. You’ve come at a great time!”"
     hide fog
     scene bg merchants_home with Dissolve(1.0)
     show merchant southeast at spot(0.68, 0.9, 1.2), breathe with dissolve
     play amb s_fireplace_loop fadein 1.0 volume 0.4
     "He invites you into his home and gives you some spare clothes. “Where ya comin’ from?” he inquires, but you silently shake your head no. “Not much of a talker, are ya?"
     play sound s_coins_jinglinh_loop volume 0.6
-    "Never mind that, our little town supports anyone in need of a fresh start, provided they can support us with a few pesetas.”"
+    "“Never mind that, our little town supports anyone in need of a fresh start, provided they can support us with a few pesetas.”"
     play sound s_coins_dropping_into_wooden_box
     "He winks and playfully elbows you. He’s a little strange, but you can tell he is a good man."
     show merchant south at spot(0.68, 0.9, 1.2), breathe
     "“Well, look at you, mate! You’re dressed perfectly for the ceremony."
     show merchant west at walk_across(0.68, 0.2, 2.5, 0.9, 1.2)
-    "Follow me, and I’ll getcha introduced to the village elder.”"
+    "“Follow me, and I’ll getcha introduced to the village elder.”"
     hide merchant
     stop amb fadeout 0.5
     scene bg village_street at slow_push with Dissolve(1.5)
@@ -344,9 +344,9 @@ label p8:
     "“That’s our leader,” the merchant whispers to you as you make your way down the aisle."
     show elder south at spot(0.7, 0.92, 1.1), breathe
     show merchant southeast at spot(0.25, 0.95, 1.15), breathe
-    "“Ello my lady!” The merchant says with a courteous bow. “This ‘ere is the fresh meat. I just wanted to introduce him before the ceremony begins.”"
+    "“’Ello my lady!” The merchant says with a courteous bow. “This ’ere is the fresh meat. I just wanted to introduce him before the ceremony begins.”"
     hide merchant with dissolve
-    "The woman waves off the merchant, who silently takes a seat in the front pews. She scans you closely, with calculating, prying eyes. “Where have you come from?” she inquisition, a subtle resentment in her voice. You give her a defiant look in retaliation."
+    "The woman waves off the merchant, who silently takes a seat in the front pews. She scans you closely, with calculating, prying eyes. “Where have you come from?” she inquires, a subtle resentment in her voice. You give her a defiant look in retaliation."
     show elder southwest at spot(0.72, 0.92, 1.1), breathe
     with vpunch
     "Suddenly, she reels backwards in shock."
@@ -405,7 +405,7 @@ label p11:
     "It would be foolish to continue your journey in your current state. Tired and injured, you might meander around the forest all night and never find the village, at least not before something else finds you."
     "So, you decide to hunker down in the cabin, resting and tending to your wounds for as long as your paranoia will allow."
     play amb2 s_looped_water_drip fadein 1.0 volume 0.7
-    "As you approach the weathered steps, you smell dew, and you warped, wet wood chills you. On the steps, the fresh, cold air is replaced with the stink of rotting wood. It reminds you of that room in the castle."
+    "As you approach the weathered steps, you smell dew, and the warped, wet wood chills you. On the steps, the fresh, cold air is replaced with the stink of rotting wood. It reminds you of that room in the castle."
     play sound s_soft_thud
     "You push the old door open, letting out a painful-sounding creak as its damp, spongy texture squishes under your hand."
     hide rain
@@ -519,14 +519,14 @@ label p14:
     "Instead of going down the dark hallway, you go up the stairs to investigate where he came from."
     scene bg grand_staircase at slow_push with Dissolve(1.2)
     play amb s_looped_water_drip volume 0.4
-    "The staircase was grand and spiraling. Had its carpet not stenched of mildew, it might actually have been quite nice. You finally made your way to the top of the staircase. Your legs ached, but you did not dare to slow down or make a sound."
+    "The staircase was grand and spiraling. Had its carpet not reeked of mildew, it might actually have been quite nice. You finally made your way to the top of the staircase. Your legs ached, but you did not dare to slow down or make a sound."
     scene bg marshals_bedroom at slow_push with Dissolve(1.5)
     play amb s_looping_chains_dragging fadein 1.0 volume 0.4
-    "At the top was a single, huge bedroom, though it looked more like a torture chamber. You silently snuck around the chains hanging from the ceiling, being sure not to rattle them. On your right, you notice a humongous, padded, structure, a mix between a bed and a coffin."
+    "At the top was a single, huge bedroom, though it looked more like a torture chamber. You silently snuck around the chains hanging from the ceiling, being sure not to rattle them. On your right, you notice a humongous, padded structure, a mix between a bed and a coffin."
     show red_glow with Dissolve(1.0)
     "Your attention is directed to the small glass pedestal, locked away at the far end of the room."
     play sound s_dark_magic_glimmer_sound
-    "Inside, red gemstone shone in a beautiful glow. It was the amulet."
+    "Inside, a red gemstone shone in a beautiful glow. It was the amulet."
     play amb2 s_looping_heartbeat fadein 1.0 volume 0.8
     "You feel yourself being entranced by its divine power, your focus lasered in on the artifact."
     play sound s_soft_thud
@@ -545,9 +545,7 @@ label p14:
     "You see the amulet in his eyes, calling you, guiding you."
     $ renpy.config.skipping = None
     $ command = renpy.input("You command:", length=80)
-    $ spoken = re.sub(r"[^a-z ]", " ", command.lower())
-    $ spoken = " ".join(spoken.split())
-    if "marshal" in spoken and "corpus tuum est puparium meum" in spoken:
+    if spell_is_correct(command):
         jump p15
     else:
         jump p17
@@ -591,9 +589,9 @@ label p15:
 label p16:
     stop amb2 fadeout 0.5
     play sound s_gurgling_churning_sound
-    "With all your might, you drag the Marshal's huge body across the floor. Painstakingly, the mold his warm, liquidy pink stump into the shape of the key."
+    "With all your might, you drag the Marshal's huge body across the floor. Painstakingly, you mold his warm, liquidy pink stump into the shape of the key."
     with vpunch
-    "The process burns your hand beyond repair, but that doesn’t matter; you won’t need them soon enough."
+    "The process burns your hands beyond repair, but that doesn’t matter; you won’t need them soon enough."
     play sound s_dark_magic_glimmer_sound
     "The key works, and you force the glass box open with shaky hands."
     play music m_catacombs volume 0.3
